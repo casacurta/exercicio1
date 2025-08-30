@@ -10,7 +10,6 @@ public class Cliente {
     Date cadastro;
 
     Logger logger = Logger.getLogger(Cliente.class.getName());
- 
 
 
     public Cliente(String n, String e, int i) {
