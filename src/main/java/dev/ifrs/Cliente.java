@@ -1,11 +1,15 @@
 package dev.ifrs;
 
 import java.util.Date;
+import java.util.logging.Logger;
 
 public class Cliente {
     private String nome;
     private String email;
     private int idade;
+    Date cadastro;
+
+    Logger logger = Logger.getLogger(Cliente.class.getName());
  
 
 
@@ -13,7 +17,7 @@ public class Cliente {
         this.nome = n;
         this.email = e;
         this.idade = i;
-        cadastro = new Date();
+        this.cadastro = new Date();
         
     }
 

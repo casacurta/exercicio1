@@ -2,12 +2,15 @@ package dev.ifrs;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.logging.Logger;
 
 public class Pedido {
     private List<String> itens = new ArrayList<>();
     private double valorTotal;
     private String status = "NOVO";
     private static final String CONST = "PROCESSANDO";
+    
+    Logger logger = Logger.getLogger(Pedido.class.getName());
 
     public void adicionarItem(String nome, double preco){
         if (nome == null || nome.isEmpty()) {

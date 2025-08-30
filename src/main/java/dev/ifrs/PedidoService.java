@@ -1,8 +1,10 @@
 package dev.ifrs;
 
-import br.com.exemplo.modelo.Pedido;
+import java.util.logging.Logger;
 
 public class PedidoService {
+
+    Logger logger = Logger.getLogger(PedidoService.class.getName());
 
     public synchronized boolean processaOuNao(Pedido p, int t){
         if (p == null) return false;
@@ -28,7 +30,7 @@ public class PedidoService {
         }
 
         logger.info("Processando pedido no serviço...");
-        p.FecharPedido(true);
+        p.fecharPedido(true);
         return true;
     }
 
